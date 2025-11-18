@@ -1,0 +1,20 @@
+{
+  "name": "log-correlator-app",
+  "version": "1.0.0",
+  "description": "A backend and frontend for displaying correlated logs from Elasticsearch.",
+  "main": "server.js",
+  "scripts": {
+    "prestart": "esbuild public/index.tsx --bundle --outfile=public/dist/bundle.js --jsx=automatic --loader:.ts=tsx",
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@elastic/elasticsearch": "^8.12.2",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "esbuild": "^0.20.2",
+    "express": "^4.18.2"
+  }
+}

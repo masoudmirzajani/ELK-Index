@@ -1,0 +1,5 @@
+{
+  "name": "Elasticsearch Log Correlator",
+  "description": "A full-stack application to fetch, correlate, and display log problems from Elasticsearch. Includes a Node.js backend and a React frontend.",
+  "requestFramePermissions": []
+}

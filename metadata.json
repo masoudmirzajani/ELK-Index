@@ -1,0 +1,5 @@
+{
+  "name": "Elasticsearch Log Correlator UI",
+  "description": "An application to display correlated log problems from Elasticsearch data, allowing users to view details, silence alerts, and simulate sending notifications to Microsoft Teams.",
+  "requestFramePermissions": []
+}
